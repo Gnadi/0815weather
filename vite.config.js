@@ -27,7 +27,7 @@ export default defineConfig({
     // Target modern browsers — reduces polyfill overhead
     target: 'es2020',
 
-    minify: 'esbuild',
+    minify: 'oxc',
     sourcemap: false,
   },
 
