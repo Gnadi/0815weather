@@ -91,3 +91,13 @@ Each round starts with 1000 points. Use hints (continent, country, population, h
 ## Built By
 
 The UI/UX was designed with **Google Stitch**. The entire implementation was then built by **Claude Code** (Anthropic's AI coding agent), with a developer acting in an advisory role only — providing direction and feedback, but writing no code.
+
+## License
+
+Copyright (C) 2026 Johannes Gnadlinger
+
+0815weather is free software under the GNU Affero General Public License, version 3
+or (at your option) any later version (`AGPL-3.0-or-later`) — see
+[LICENSE](LICENSE). You may use, study, change and share it, commercially too. Whoever
+passes on a changed version, or lets others use one over a network, must offer
+them its source code under the same license.
