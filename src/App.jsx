@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import WeatherPanel from './components/WeatherPanel';
 import GameMode from './components/GameMode';
 import SearchBar from './components/SearchBar';
@@ -191,6 +192,7 @@ export default function App() {
 
       {/* Bottom ticker */}
       <WeatherTicker />
+      <Analytics />
     </div>
   );
 }
